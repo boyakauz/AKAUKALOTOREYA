@@ -1,0 +1,20 @@
+# Environment va maxfiy fayllar
+.env
+credentials.json
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS fayllar
+.DS_Store
+Thumbs.db
+
+# IDE sozlamalari
+.vscode/
+.idea/
+*.swp
+*.swo

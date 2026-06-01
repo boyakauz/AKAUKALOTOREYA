@@ -1,0 +1,26 @@
+{
+  "name": "aka-uka-lottery-bot",
+  "version": "1.0.0",
+  "description": "AKA UKA Lotereya Bot - Telegram + VK bilet tizimi",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "vk",
+    "lottery",
+    "tickets"
+  ],
+  "author": "AKA UKA",
+  "license": "ISC",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "vk-io": "^4.7.0",
+    "googleapis": "^126.0.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  }
+}
